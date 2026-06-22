@@ -1,0 +1,223 @@
+what_is_your_occupation?,what_best_describes_you?,what_stage_best_describes_your_business?,business_size,industry_type,years_of_operation,digital_maturity,sustainability_knowledge,innovation_capability,resource_availability,access_to_funding,customer_demand,competitive_pressure,supplier_support,government_incentives,environmental_regulations,waste_practices,ce_integration,CE_adoption_class,CE_readiness_score,CE_readiness_class
+Student,Moderately Aware,Moderately Important,Sometimes,Neutral,11–20%,,3,,2,,3.0,,,,,,,Moderate Adoption,0.158,Low Readiness
+Student,Aware,Important,Often,Neutral,21–30%,,4,3.0,2,,3.0,,,,,,,Moderate Adoption,0.26299999999999996,Low Readiness
+Student,Moderately Aware,Important,Often,Agree,0–5%,,3,3.0,1,,,,,,,,,Moderate Adoption,0.159,Low Readiness
+Student,Moderately Aware,Important,Sometimes,Agree,6–10%,,5,,2,,,,,,,,,Moderate Adoption,0.16799999999999998,Low Readiness
+Entrepreneur,Highly Aware,Slightly Important,Often,Strongly Agree,6–10%,,5,,2,,,,,,,,,Moderate Adoption,0.16799999999999998,Low Readiness
+Entrepreneur,Moderately Aware,Important,Often,Neutral,11–20%,,2,,1,,,,,,,,,High Adoption,0.054,Low Readiness
+Student,Highly Aware,Moderately Important,Sometimes,Disagree,11–20%,,2,,4,,,,,,,,,Moderate Adoption,0.126,Low Readiness
+Student,Slightly Aware,Slightly Important,Always,Disagree,0–5%,,5,,1,,,,,,,,,High Adoption,0.144,Low Readiness
+Student,Highly Aware,Not Important,Never,Disagree,0–5%,,5,,1,,3.0,,,,,,,Moderate Adoption,0.194,Low Readiness
+Student,Aware,Moderately Important,Often,Strongly Disagree,21–30%,,1,,1,,,,,,,,,Moderate Adoption,0.024,Low Readiness
+Other,Aware,Moderately Important,Sometimes,Strongly Agree,11–20%,,3,,4,,,,,,,,,Moderate Adoption,0.156,Low Readiness
+Student,Highly Aware,Extremely Important,Rarely,Neutral,6–10%,,4,,3,,,,,,,,,Moderate Adoption,0.16199999999999998,Low Readiness
+Student,Highly Aware,Slightly Important,Often,Strongly Agree,0–5%,,3,,3,,,,,,,,,High Adoption,0.132,Low Readiness
+Entrepreneur,Not Aware,Extremely Important,Always,Agree,11–20%,,3,,4,,,,,,,,,High Adoption,0.156,Low Readiness
+Student,Aware,Slightly Important,Always,Agree,11–20%,,5,3.0,1,,,,,,,,,Moderate Adoption,0.219,Low Readiness
+Other,Aware,Moderately Important,Always,Disagree,6–10%,,2,,2,,,,,,,,,Moderate Adoption,0.078,Low Readiness
+Student,Moderately Aware,Moderately Important,Never,Strongly Agree,6–10%,,5,,3,,,,,,,,,Moderate Adoption,0.192,Low Readiness
+Student,Not Aware,Extremely Important,Always,Strongly Agree,11–20%,,1,,4,,,,,,,,,Moderate Adoption,0.096,Low Readiness
+Entrepreneur,Aware,Extremely Important,Always,Neutral,11–20%,,5,,1,,,,,,,,,Moderate Adoption,0.144,Low Readiness
+Student,Aware,Slightly Important,Often,Agree,0–5%,,4,,1,,,,,,,,,Moderate Adoption,0.11399999999999999,Low Readiness
+Other,Moderately Aware,Not Important,Sometimes,Strongly Agree,0–5%,,5,,4,,,,,,,,,Low Adoption,0.216,Low Readiness
+Other,Highly Aware,Slightly Important,Often,Strongly Agree,Above 30%,,5,,3,,,,,,,,,High Adoption,0.192,Low Readiness
+Student,Moderately Aware,Not Important,Always,Neutral,6–10%,,2,,3,,,,,,,,,Moderate Adoption,0.102,Low Readiness
+Other,Moderately Aware,Not Important,Always,Disagree,Above 30%,,4,,2,,,,,,,,,High Adoption,0.138,Low Readiness
+Student,Moderately Aware,Slightly Important,Always,Strongly Agree,0–5%,,5,,4,,,,,,,,,High Adoption,0.216,Low Readiness
+Other,Moderately Aware,Moderately Important,Never,Disagree,0–5%,,4,,1,,,,,,,,,Moderate Adoption,0.11399999999999999,Low Readiness
+Student,Slightly Aware,Moderately Important,Often,Agree,11–20%,,2,,3,,,,,,,,,High Adoption,0.102,Low Readiness
+Other,Slightly Aware,Important,Never,Neutral,11–20%,,1,3.0,4,,,,,,,,,Moderate Adoption,0.17099999999999999,Low Readiness
+Student,Aware,Important,Always,Strongly Agree,0–5%,,4,,1,,,,,,,,,High Adoption,0.11399999999999999,Low Readiness
+Other,Aware,Extremely Important,Sometimes,Strongly Agree,6–10%,,5,,4,,,,,,,,,High Adoption,0.216,Low Readiness
+Student,Aware,Extremely Important,Often,Strongly Agree,0–5%,,5,,3,,,,,,,,,Moderate Adoption,0.192,Low Readiness
+Other,Slightly Aware,Not Important,Rarely,Agree,11–20%,,3,,3,,,,,,,,,Moderate Adoption,0.132,Low Readiness
+Entrepreneur,Aware,Moderately Important,Always,Neutral,Above 30%,,5,,0,,,,,,,,,Moderate Adoption,0.12,Low Readiness
+Student,Slightly Aware,Moderately Important,Sometimes,Neutral,0–5%,,2,,3,,,,,,,,,Moderate Adoption,0.102,Low Readiness
+Student,Highly Aware,Moderately Important,Never,Strongly Agree,6–10%,,4,,0,,,,,,,,,Moderate Adoption,0.09,Low Readiness
+Other,Aware,Moderately Important,Always,Neutral,6–10%,,4,,2,,3.0,,,,,,,High Adoption,0.188,Low Readiness
+Student,Aware,Not Important,Always,Neutral,11–20%,,1,,2,,,,,,,,,High Adoption,0.048,Low Readiness
+Employee,Highly Aware,Extremely Important,Always,Strongly Agree,Above 30%,,5,,1,,,,,,,,,Moderate Adoption,0.144,Low Readiness
+Student,Highly Aware,Important,Rarely,Neutral,0–5%,,5,,1,,,,,,,,,High Adoption,0.144,Low Readiness
+Student,Slightly Aware,Moderately Important,Sometimes,Agree,0–5%,,5,,2,,,,,,,,,Low Adoption,0.16799999999999998,Low Readiness
+Student,Moderately Aware,Extremely Important,Often,Neutral,Above 30%,,3,,3,,,,,,,,,Moderate Adoption,0.132,Low Readiness
+Student,Highly Aware,Extremely Important,Always,Strongly Agree,6–10%,,5,,1,,3.0,,,,,,,Moderate Adoption,0.194,Low Readiness
+Student,Aware,Extremely Important,Always,Neutral,0–5%,,4,,3,,,,,,,,,High Adoption,0.16199999999999998,Low Readiness
+Student,Highly Aware,Slightly Important,Sometimes,Neutral,6–10%,,4,,3,,3.0,,,,,,,Low Adoption,0.21199999999999997,Low Readiness
+Student,Highly Aware,Moderately Important,Always,Agree,0–5%,,4,3.0,3,,,,,,,,,Moderate Adoption,0.237,Low Readiness
+Student,Aware,Important,Sometimes,Neutral,0–5%,,3,,2,,,,,,,,,Moderate Adoption,0.108,Low Readiness
+Student,Aware,Important,Sometimes,Disagree,6–10%,,3,,2,,,,,,,,,Moderate Adoption,0.108,Low Readiness
+Student,Moderately Aware,Not Important,Never,Disagree,6–10%,,4,,0,,,,,,,,,Low Adoption,0.09,Low Readiness
+Student,Aware,Moderately Important,Sometimes,Disagree,6–10%,,1,,3,,3.0,,,,,,,Moderate Adoption,0.122,Low Readiness
+Student,Highly Aware,Not Important,Always,Disagree,11–20%,,4,,1,,,,,,,,,Moderate Adoption,0.11399999999999999,Low Readiness
+Student,Slightly Aware,Extremely Important,Often,Disagree,11–20%,,2,,0,,,,,,,,,High Adoption,0.03,Low Readiness
+Student,Aware,Slightly Important,Always,Strongly Disagree,6–10%,,3,3.0,1,,,,,,,,,Moderate Adoption,0.159,Low Readiness
+Entrepreneur,Slightly Aware,Important,Sometimes,Agree,6–10%,,5,,3,,3.0,,,,,,,High Adoption,0.242,Low Readiness
+Student,Aware,Not Important,Often,Strongly Disagree,6–10%,,5,,3,,,,,,,,,Moderate Adoption,0.192,Low Readiness
+Other,Slightly Aware,Important,Sometimes,Neutral,21–30%,,5,3.0,1,,3.0,,,,,,,Moderate Adoption,0.269,Low Readiness
+Student,Aware,Extremely Important,Often,Strongly Agree,11–20%,,1,3.0,3,,,,,,,,,Moderate Adoption,0.147,Low Readiness
+Student,Highly Aware,Important,Always,Strongly Disagree,6–10%,,5,,3,,3.0,,,,,,,High Adoption,0.242,Low Readiness
+Student,Slightly Aware,Moderately Important,Always,Disagree,Above 30%,,5,,3,,,,,,,,,Moderate Adoption,0.192,Low Readiness
+Student,Highly Aware,Moderately Important,Sometimes,Disagree,11–20%,,1,3.0,4,,,,,,,,,High Adoption,0.17099999999999999,Low Readiness
+Other,Moderately Aware,Important,Sometimes,Disagree,11–20%,,5,,4,,,,,,,,,Moderate Adoption,0.216,Low Readiness
+Other,Highly Aware,Moderately Important,Sometimes,Strongly Disagree,6–10%,,2,,3,,,,,,,,,Moderate Adoption,0.102,Low Readiness
+Student,Slightly Aware,Moderately Important,Sometimes,Neutral,21–30%,,4,,3,,,,,,,,,Moderate Adoption,0.16199999999999998,Low Readiness
+Student,Highly Aware,Important,Often,Disagree,6–10%,,4,3.0,3,,,,,,,,,Moderate Adoption,0.237,Low Readiness
+Other,Highly Aware,Important,Rarely,Agree,11–20%,,3,,1,,,,,,,,,High Adoption,0.08399999999999999,Low Readiness
+Student,Moderately Aware,Extremely Important,Sometimes,Neutral,21–30%,,4,,1,,3.0,,,,,,,Moderate Adoption,0.16399999999999998,Low Readiness
+Student,Aware,Extremely Important,Sometimes,Agree,0–5%,,5,3.0,2,,,,,,,,,Moderate Adoption,0.243,Low Readiness
+Student,Highly Aware,Important,Sometimes,Strongly Agree,6–10%,,4,,4,,,,,,,,,Moderate Adoption,0.186,Low Readiness
+Student,Slightly Aware,Moderately Important,Sometimes,Agree,11–20%,,1,,3,,,,,,,,,Moderate Adoption,0.072,Low Readiness
+Employee,Highly Aware,Moderately Important,Often,Disagree,11–20%,,4,3.0,3,,,,,,,,,Low Adoption,0.237,Low Readiness
+Student,Highly Aware,Moderately Important,Always,Strongly Disagree,11–20%,,5,,1,,,,,,,,,High Adoption,0.144,Low Readiness
+Student,Aware,Not Important,Rarely,Strongly Disagree,Above 30%,,4,,3,,,,,,,,,Low Adoption,0.16199999999999998,Low Readiness
+Entrepreneur,Aware,Moderately Important,Often,Strongly Disagree,6–10%,,4,3.0,1,,,,,,,,,Moderate Adoption,0.18899999999999997,Low Readiness
+Student,Moderately Aware,Moderately Important,Sometimes,Strongly Agree,21–30%,,4,,2,,,,,,,,,High Adoption,0.138,Low Readiness
+Student,Aware,Important,Never,Strongly Disagree,21–30%,,4,,3,,,,,,,,,High Adoption,0.16199999999999998,Low Readiness
+Student,Highly Aware,Not Important,Always,Strongly Disagree,11–20%,,5,,3,,,,,,,,,Moderate Adoption,0.192,Low Readiness
+Student,Slightly Aware,Moderately Important,Often,Strongly Disagree,Above 30%,,5,,3,,3.0,,,,,,,Moderate Adoption,0.242,Low Readiness
+Student,Highly Aware,Not Important,Always,Strongly Agree,21–30%,,3,,4,,,,,,,,,Moderate Adoption,0.156,Low Readiness
+Employee,Highly Aware,Moderately Important,Always,Strongly Disagree,0–5%,,5,,1,,,,,,,,,Low Adoption,0.144,Low Readiness
+Other,Aware,Important,Rarely,Neutral,6–10%,,5,,2,,,,,,,,,High Adoption,0.16799999999999998,Low Readiness
+Student,Aware,Extremely Important,Rarely,Strongly Disagree,0–5%,,5,,1,,,,,,,,,Moderate Adoption,0.144,Low Readiness
+Student,Not Aware,Not Important,Always,Strongly Agree,21–30%,,5,,1,,,,,,,,,Moderate Adoption,0.144,Low Readiness
+Other,Highly Aware,Important,Sometimes,Disagree,0–5%,,4,,4,,,,,,,,,Moderate Adoption,0.186,Low Readiness
+Student,Highly Aware,Important,Often,Strongly Disagree,11–20%,,4,,1,,,,,,,,,Moderate Adoption,0.11399999999999999,Low Readiness
+Student,Slightly Aware,Extremely Important,Never,Strongly Disagree,21–30%,,4,,2,,,,,,,,,Low Adoption,0.138,Low Readiness
+Student,Aware,Important,Never,Neutral,6–10%,,3,,4,,,,,,,,,Moderate Adoption,0.156,Low Readiness
+Employee,Highly Aware,Slightly Important,Often,Neutral,11–20%,,3,,1,,3.0,,,,,,,High Adoption,0.134,Low Readiness
+Employee,Highly Aware,Not Important,Often,Strongly Disagree,11–20%,,5,3.0,1,,,,,,,,,Moderate Adoption,0.219,Low Readiness
+Student,Moderately Aware,Important,Sometimes,Agree,11–20%,,5,,4,,3.0,,,,,,,Low Adoption,0.266,Low Readiness
+Student,Highly Aware,Important,Rarely,Strongly Agree,6–10%,,5,,3,,,,,,,,,High Adoption,0.192,Low Readiness
+Student,Aware,Extremely Important,Always,Disagree,0–5%,,5,,4,,,,,,,,,Moderate Adoption,0.216,Low Readiness
+Student,Aware,Extremely Important,Often,Disagree,11–20%,,3,3.0,3,,,,,,,,,Moderate Adoption,0.20700000000000002,Low Readiness
+Student,Highly Aware,Extremely Important,Sometimes,Disagree,11–20%,,5,,4,,,,,,,,,Moderate Adoption,0.216,Low Readiness
+Student,Aware,Extremely Important,Often,Strongly Disagree,11–20%,,4,,2,,,,,,,,,Moderate Adoption,0.138,Low Readiness
+,Entrepreneur,Growing Business,2–10 employees,Agriculture,1–3 years,5.0,5,2.0,1,5.0,1.0,1.0,1.0,4.0,4.0,4.0,1.0,Moderate Adoption,0.5415,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,More than 200 employees,Service,Less than 1 year,4.0,2,3.0,2,5.0,5.0,2.0,4.0,1.0,4.0,5.0,1.0,Moderate Adoption,0.493,Moderate Readiness
+,Startup Founder,Mature Business,More than 200 employees,Manufacturing,8–15 years,3.0,4,4.0,2,5.0,4.0,2.0,5.0,5.0,4.0,5.0,4.0,Moderate Adoption,0.7454999999999998,High Readiness
+,Startup Founder,Early Stage Startup,11–50 employees,Agriculture,More than 15 years,4.0,2,2.0,2,2.0,4.0,5.0,2.0,3.0,5.0,1.0,4.0,Moderate Adoption,0.4680000000000001,Moderate Readiness
+,Business Owner,Early Stage Startup,More than 200 employees,Retail,Less than 1 year,4.0,4,2.0,4,2.0,4.0,2.0,2.0,5.0,4.0,4.0,1.0,Moderate Adoption,0.546,Moderate Readiness
+,Business Owner,Mature Business,More than 200 employees,Manufacturing,Less than 1 year,4.0,5,2.0,4,4.0,1.0,5.0,4.0,4.0,4.0,4.0,2.0,Moderate Adoption,0.5760000000000001,Moderate Readiness
+,Student,Growing Business,51–200 employees,Manufacturing,8–15 years,5.0,5,4.0,2,5.0,1.0,5.0,2.0,3.0,4.0,5.0,3.0,Moderate Adoption,0.6705000000000001,Moderate Readiness
+,Business Owner,Idea Stage,11–50 employees,Technology,More than 15 years,5.0,4,4.0,2,4.0,4.0,4.0,1.0,5.0,5.0,5.0,1.0,Moderate Adoption,0.678,Moderate Readiness
+,Business Owner,Growing Business,More than 200 employees,Retail,8–15 years,4.0,3,5.0,2,1.0,4.0,1.0,1.0,2.0,5.0,4.0,1.0,Moderate Adoption,0.45299999999999996,Moderate Readiness
+,Employee involved in business decisions,Idea Stage,More than 200 employees,Retail,More than 15 years,4.0,5,5.0,5,4.0,5.0,2.0,1.0,5.0,4.0,4.0,4.0,Moderate Adoption,0.9025,High Readiness
+,Employee involved in business decisions,Growing Business,51–200 employees,Other,8–15 years,4.0,2,3.0,2,1.0,2.0,1.0,1.0,4.0,5.0,5.0,1.0,Moderate Adoption,0.358,Low Readiness
+,Entrepreneur,Growing Business,11–50 employees,Agriculture,8–15 years,4.0,1,2.0,2,1.0,4.0,5.0,4.0,5.0,5.0,1.0,1.0,Moderate Adoption,0.3705,Low Readiness
+,Employee involved in business decisions,Mature Business,51–200 employees,Technology,8–15 years,5.0,5,5.0,3,4.0,4.0,2.0,1.0,2.0,4.0,5.0,5.0,Moderate Adoption,0.7995,High Readiness
+,Startup Founder,Growing Business,More than 200 employees,Retail,8–15 years,4.0,5,5.0,4,5.0,2.0,5.0,2.0,5.0,4.0,4.0,1.0,Moderate Adoption,0.751,High Readiness
+,Employee involved in business decisions,Growing Business,More than 200 employees,Service,4–7 years,3.0,2,4.0,2,4.0,1.0,5.0,4.0,4.0,3.0,2.0,1.0,Moderate Adoption,0.45299999999999996,Moderate Readiness
+,Startup Founder,Idea Stage,51–200 employees,Service,8–15 years,4.0,3,4.0,4,1.0,4.0,2.0,1.0,2.0,5.0,5.0,1.0,Moderate Adoption,0.4634999999999999,Moderate Readiness
+,Business Owner,Growing Business,51–200 employees,Retail,More than 15 years,4.0,4,2.0,2,5.0,2.0,5.0,5.0,4.0,4.0,2.0,2.0,Moderate Adoption,0.5605,Moderate Readiness
+,Business Owner,Mature Business,More than 200 employees,Manufacturing,8–15 years,5.0,4,4.0,2,4.0,4.0,4.0,1.0,2.0,4.0,4.0,1.0,Moderate Adoption,0.5880000000000001,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,More than 200 employees,Retail,1–3 years,5.0,5,4.0,2,4.0,2.0,5.0,4.0,2.0,4.0,2.0,2.0,Moderate Adoption,0.598,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,2–10 employees,Other,1–3 years,5.0,5,4.0,2,5.0,3.0,2.0,1.0,5.0,4.0,3.0,1.0,Moderate Adoption,0.7205,High Readiness
+,Business Owner,Growing Business,More than 200 employees,Other,Less than 1 year,4.0,4,2.0,4,4.0,5.0,5.0,2.0,1.0,2.0,4.0,4.0,Moderate Adoption,0.616,Moderate Readiness
+,Business Owner,Growing Business,11–50 employees,Manufacturing,8–15 years,5.0,4,5.0,2,2.0,3.0,5.0,5.0,5.0,5.0,2.0,1.0,Moderate Adoption,0.6154999999999999,Moderate Readiness
+,Entrepreneur,Idea Stage,11–50 employees,Agriculture,8–15 years,5.0,3,5.0,3,2.0,1.0,2.0,1.0,2.0,5.0,2.0,4.0,Moderate Adoption,0.5594999999999999,Moderate Readiness
+,Startup Founder,Early Stage Startup,More than 200 employees,Manufacturing,More than 15 years,5.0,1,5.0,2,1.0,2.0,5.0,4.0,5.0,4.0,5.0,2.0,Moderate Adoption,0.493,Moderate Readiness
+,Employee involved in business decisions,Mature Business,51–200 employees,Manufacturing,Less than 1 year,5.0,5,2.0,2,4.0,4.0,1.0,2.0,3.0,2.0,1.0,4.0,Moderate Adoption,0.6629999999999999,Moderate Readiness
+,Student,Early Stage Startup,More than 200 employees,Service,More than 15 years,4.0,4,4.0,4,5.0,5.0,1.0,4.0,5.0,4.0,2.0,2.0,Moderate Adoption,0.7885,High Readiness
+,Entrepreneur,Growing Business,51–200 employees,Retail,1–3 years,5.0,5,2.0,2,1.0,1.0,1.0,4.0,5.0,4.0,4.0,1.0,Moderate Adoption,0.44549999999999995,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,More than 200 employees,Service,8–15 years,5.0,5,2.0,3,5.0,2.0,1.0,4.0,5.0,4.0,3.0,4.0,Moderate Adoption,0.7344999999999999,High Readiness
+,Startup Founder,Growing Business,More than 200 employees,Retail,8–15 years,5.0,5,1.0,2,4.0,2.0,4.0,1.0,2.0,4.0,4.0,4.0,Moderate Adoption,0.5455,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,51–200 employees,Manufacturing,8–15 years,5.0,4,2.0,4,1.0,2.0,5.0,2.0,5.0,5.0,1.0,2.0,Moderate Adoption,0.5185000000000001,Moderate Readiness
+,Student,Idea Stage,51–200 employees,Retail,4–7 years,4.0,4,4.0,5,1.0,4.0,5.0,5.0,4.0,4.0,4.0,5.0,Moderate Adoption,0.6975,Moderate Readiness
+,Business Owner,Growing Business,More than 200 employees,Manufacturing,4–7 years,4.0,4,2.0,4,4.0,2.0,5.0,2.0,4.0,2.0,1.0,3.0,Moderate Adoption,0.601,Moderate Readiness
+,Business Owner,Growing Business,More than 200 employees,Technology,1–3 years,5.0,4,5.0,2,4.0,4.0,5.0,1.0,5.0,5.0,4.0,2.0,Moderate Adoption,0.7454999999999999,High Readiness
+,Startup Founder,Growing Business,More than 200 employees,Manufacturing,More than 15 years,5.0,5,4.0,4,4.0,5.0,5.0,2.0,1.0,5.0,5.0,4.0,Moderate Adoption,0.7509999999999999,High Readiness
+,Employee involved in business decisions,Growing Business,51–200 employees,Technology,8–15 years,5.0,5,5.0,2,4.0,2.0,4.0,5.0,2.0,2.0,2.0,2.0,Moderate Adoption,0.6355000000000001,Moderate Readiness
+,Business Owner,Early Stage Startup,More than 200 employees,Manufacturing,Less than 1 year,4.0,2,5.0,2,5.0,4.0,2.0,2.0,5.0,4.0,2.0,1.0,Moderate Adoption,0.6629999999999999,Moderate Readiness
+,Business Owner,Early Stage Startup,51–200 employees,Other,More than 15 years,4.0,2,5.0,4,5.0,1.0,5.0,4.0,4.0,2.0,2.0,2.0,Moderate Adoption,0.636,Moderate Readiness
+,Employee involved in business decisions,Growing Business,More than 200 employees,Retail,More than 15 years,5.0,4,2.0,4,3.0,2.0,5.0,4.0,4.0,2.0,4.0,2.0,Moderate Adoption,0.5635000000000001,Moderate Readiness
+,Startup Founder,Early Stage Startup,51–200 employees,Service,More than 15 years,5.0,4,4.0,3,5.0,1.0,5.0,1.0,2.0,4.0,4.0,4.0,Moderate Adoption,0.6645,Moderate Readiness
+,Business Owner,Mature Business,More than 200 employees,Service,Less than 1 year,5.0,2,4.0,2,5.0,2.0,1.0,4.0,5.0,4.0,2.0,4.0,Moderate Adoption,0.6954999999999999,Moderate Readiness
+,Employee involved in business decisions,Growing Business,More than 200 employees,Manufacturing,More than 15 years,4.0,2,5.0,3,4.0,2.0,5.0,1.0,5.0,5.0,4.0,1.0,Moderate Adoption,0.5995,Moderate Readiness
+,Employee involved in business decisions,Growing Business,51–200 employees,Technology,8–15 years,5.0,1,2.0,4,1.0,2.0,2.0,1.0,4.0,4.0,1.0,2.0,Moderate Adoption,0.3985000000000001,Low Readiness
+,Business Owner,Growing Business,More than 200 employees,Retail,8–15 years,4.0,4,5.0,3,5.0,2.0,5.0,2.0,4.0,2.0,2.0,2.0,Moderate Adoption,0.697,Moderate Readiness
+,Student,Mature Business,More than 200 employees,Technology,1–3 years,4.0,3,3.0,5,4.0,2.0,2.0,1.0,5.0,5.0,2.0,4.0,Moderate Adoption,0.6925,Moderate Readiness
+,Employee involved in business decisions,Mature Business,More than 200 employees,Manufacturing,Less than 1 year,5.0,4,5.0,4,1.0,4.0,2.0,2.0,4.0,5.0,3.0,2.0,Moderate Adoption,0.6509999999999999,Moderate Readiness
+,Business Owner,Growing Business,More than 200 employees,Technology,8–15 years,1.0,4,4.0,4,5.0,1.0,4.0,1.0,4.0,4.0,4.0,5.0,Moderate Adoption,0.6585,Moderate Readiness
+,Business Owner,Early Stage Startup,More than 200 employees,Retail,More than 15 years,5.0,5,3.0,2,5.0,5.0,5.0,2.0,5.0,4.0,4.0,1.0,Moderate Adoption,0.733,High Readiness
+,Entrepreneur,Growing Business,51–200 employees,Service,8–15 years,5.0,5,4.0,5,4.0,5.0,5.0,5.0,5.0,5.0,1.0,4.0,Moderate Adoption,0.8949999999999999,High Readiness
+,Entrepreneur,Growing Business,More than 200 employees,Other,8–15 years,3.0,3,4.0,4,1.0,2.0,5.0,2.0,3.0,4.0,4.0,2.0,Moderate Adoption,0.4435,Moderate Readiness
+,Employee involved in business decisions,Growing Business,51–200 employees,Retail,1–3 years,4.0,4,4.0,2,3.0,4.0,1.0,4.0,2.0,4.0,1.0,1.0,Moderate Adoption,0.5205,Moderate Readiness
+,Employee involved in business decisions,Growing Business,More than 200 employees,Manufacturing,4–7 years,5.0,5,5.0,4,1.0,4.0,5.0,2.0,2.0,4.0,2.0,4.0,Moderate Adoption,0.6809999999999999,Moderate Readiness
+,Business Owner,Mature Business,51–200 employees,Technology,1–3 years,4.0,3,3.0,4,5.0,2.0,5.0,4.0,4.0,3.0,2.0,2.0,Moderate Adoption,0.616,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,More than 200 employees,Manufacturing,More than 15 years,4.0,1,4.0,4,5.0,1.0,2.0,2.0,4.0,4.0,4.0,4.0,Moderate Adoption,0.6285,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,11–50 employees,Manufacturing,More than 15 years,4.0,3,2.0,3,5.0,1.0,5.0,1.0,5.0,5.0,4.0,1.0,Moderate Adoption,0.5295,Moderate Readiness
+,Employee involved in business decisions,Growing Business,51–200 employees,Retail,8–15 years,5.0,3,4.0,3,1.0,4.0,1.0,2.0,2.0,5.0,3.0,2.0,Moderate Adoption,0.49950000000000006,Moderate Readiness
+,Student,Early Stage Startup,More than 200 employees,Manufacturing,8–15 years,4.0,4,5.0,2,4.0,1.0,1.0,4.0,4.0,4.0,2.0,1.0,Moderate Adoption,0.5804999999999999,Moderate Readiness
+,Business Owner,Growing Business,More than 200 employees,Technology,More than 15 years,5.0,3,5.0,2,5.0,1.0,4.0,1.0,5.0,3.0,3.0,5.0,Moderate Adoption,0.7679999999999999,High Readiness
+,Business Owner,Growing Business,More than 200 employees,Agriculture,Less than 1 year,4.0,5,5.0,2,4.0,2.0,4.0,4.0,4.0,5.0,2.0,2.0,Moderate Adoption,0.6655,Moderate Readiness
+,Business Owner,Early Stage Startup,51–200 employees,Manufacturing,More than 15 years,5.0,5,1.0,5,5.0,1.0,1.0,5.0,4.0,4.0,4.0,4.0,Moderate Adoption,0.69,Moderate Readiness
+,Entrepreneur,Early Stage Startup,Individual,Technology,More than 15 years,4.0,4,1.0,4,1.0,1.0,5.0,2.0,3.0,4.0,4.0,2.0,Moderate Adoption,0.366,Low Readiness
+,Student,Growing Business,More than 200 employees,Service,More than 15 years,5.0,5,5.0,3,5.0,4.0,5.0,2.0,2.0,4.0,4.0,1.0,Moderate Adoption,0.7170000000000001,High Readiness
+,Entrepreneur,Early Stage Startup,More than 200 employees,Manufacturing,1–3 years,4.0,4,2.0,2,4.0,1.0,2.0,1.0,4.0,4.0,1.0,1.0,Moderate Adoption,0.46799999999999997,Moderate Readiness
+,Employee involved in business decisions,Growing Business,More than 200 employees,Retail,8–15 years,5.0,5,5.0,3,4.0,1.0,4.0,1.0,5.0,2.0,1.0,3.0,Moderate Adoption,0.7545,High Readiness
+,Employee involved in business decisions,Early Stage Startup,51–200 employees,Service,More than 15 years,4.0,3,4.0,1,2.0,2.0,1.0,5.0,3.0,5.0,2.0,3.0,Moderate Adoption,0.469,Moderate Readiness
+,Business Owner,Early Stage Startup,More than 200 employees,Retail,More than 15 years,4.0,4,5.0,4,4.0,5.0,5.0,5.0,2.0,5.0,2.0,5.0,Moderate Adoption,0.7885,High Readiness
+,Student,Early Stage Startup,More than 200 employees,Service,Less than 1 year,5.0,4,1.0,4,4.0,5.0,4.0,1.0,5.0,4.0,4.0,1.0,Moderate Adoption,0.6385,Moderate Readiness
+,Business Owner,Early Stage Startup,51–200 employees,Service,8–15 years,5.0,4,2.0,3,2.0,5.0,5.0,1.0,2.0,4.0,5.0,5.0,Moderate Adoption,0.607,Moderate Readiness
+,Employee involved in business decisions,Growing Business,11–50 employees,Manufacturing,1–3 years,3.0,4,3.0,5,1.0,2.0,1.0,2.0,1.0,2.0,3.0,4.0,Moderate Adoption,0.45999999999999996,Moderate Readiness
+,Employee involved in business decisions,Growing Business,More than 200 employees,Manufacturing,1–3 years,4.0,5,3.0,5,2.0,5.0,5.0,1.0,5.0,5.0,1.0,4.0,Moderate Adoption,0.7525,High Readiness
+,Business Owner,Early Stage Startup,51–200 employees,Service,More than 15 years,3.0,5,2.0,4,5.0,3.0,4.0,2.0,5.0,2.0,4.0,1.0,Moderate Adoption,0.6335000000000001,Moderate Readiness
+,Startup Founder,Growing Business,More than 200 employees,Service,4–7 years,5.0,1,4.0,3,1.0,4.0,4.0,4.0,2.0,4.0,1.0,4.0,Moderate Adoption,0.49949999999999994,Moderate Readiness
+,Business Owner,Idea Stage,51–200 employees,Technology,1–3 years,4.0,5,4.0,3,1.0,5.0,1.0,2.0,5.0,4.0,1.0,4.0,Moderate Adoption,0.7045,High Readiness
+,Business Owner,Mature Business,Individual,Agriculture,4–7 years,5.0,5,5.0,5,1.0,4.0,5.0,4.0,1.0,1.0,1.0,4.0,Moderate Adoption,0.6749999999999999,Moderate Readiness
+,Student,Early Stage Startup,51–200 employees,Service,4–7 years,4.0,1,1.0,5,1.0,1.0,5.0,4.0,2.0,3.0,1.0,1.0,Moderate Adoption,0.24,Low Readiness
+,Employee involved in business decisions,Early Stage Startup,51–200 employees,Manufacturing,1–3 years,5.0,1,4.0,4,5.0,4.0,2.0,2.0,4.0,4.0,2.0,4.0,Moderate Adoption,0.7335,High Readiness
+,Entrepreneur,Mature Business,51–200 employees,Manufacturing,More than 15 years,5.0,4,5.0,2,1.0,2.0,4.0,4.0,5.0,4.0,1.0,1.0,Moderate Adoption,0.5529999999999999,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,51–200 employees,Technology,More than 15 years,4.0,4,4.0,5,1.0,5.0,2.0,1.0,5.0,5.0,2.0,5.0,Moderate Adoption,0.7525,High Readiness
+,Business Owner,Mature Business,More than 200 employees,Service,More than 15 years,5.0,4,2.0,3,1.0,4.0,4.0,1.0,5.0,2.0,2.0,2.0,Moderate Adoption,0.5445,Moderate Readiness
+,Employee involved in business decisions,Growing Business,More than 200 employees,Manufacturing,8–15 years,5.0,4,4.0,2,4.0,5.0,2.0,2.0,4.0,5.0,4.0,4.0,Moderate Adoption,0.7629999999999999,High Readiness
+,Business Owner,Early Stage Startup,More than 200 employees,Manufacturing,4–7 years,2.0,5,5.0,4,3.0,4.0,1.0,2.0,2.0,4.0,1.0,1.0,Moderate Adoption,0.5760000000000001,Moderate Readiness
+,Employee involved in business decisions,Growing Business,51–200 employees,Manufacturing,4–7 years,5.0,2,5.0,4,5.0,3.0,1.0,2.0,4.0,5.0,2.0,1.0,Moderate Adoption,0.686,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,More than 200 employees,Retail,More than 15 years,5.0,5,5.0,2,4.0,2.0,1.0,2.0,5.0,5.0,4.0,4.0,Moderate Adoption,0.7855,High Readiness
+,Employee involved in business decisions,Mature Business,51–200 employees,Manufacturing,8–15 years,4.0,5,4.0,2,4.0,2.0,2.0,2.0,2.0,4.0,5.0,4.0,Moderate Adoption,0.628,Moderate Readiness
+,Business Owner,Growing Business,11–50 employees,Service,4–7 years,5.0,1,3.0,2,1.0,3.0,5.0,4.0,4.0,5.0,1.0,1.0,Moderate Adoption,0.383,Low Readiness
+,Employee involved in business decisions,Growing Business,More than 200 employees,Retail,8–15 years,5.0,4,5.0,4,4.0,2.0,2.0,1.0,4.0,2.0,2.0,1.0,Moderate Adoption,0.6835,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,51–200 employees,Retail,4–7 years,5.0,5,4.0,5,4.0,4.0,2.0,5.0,2.0,4.0,1.0,1.0,Moderate Adoption,0.69,Moderate Readiness
+,Employee involved in business decisions,Growing Business,More than 200 employees,Manufacturing,8–15 years,5.0,2,3.0,2,5.0,1.0,1.0,4.0,2.0,4.0,1.0,4.0,Moderate Adoption,0.5429999999999999,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,51–200 employees,Agriculture,1–3 years,5.0,5,2.0,2,1.0,5.0,2.0,2.0,2.0,5.0,5.0,2.0,Moderate Adoption,0.48550000000000004,Moderate Readiness
+,Employee involved in business decisions,Growing Business,More than 200 employees,Technology,Less than 1 year,5.0,5,2.0,5,5.0,2.0,1.0,4.0,1.0,5.0,4.0,4.0,Moderate Adoption,0.6625,Moderate Readiness
+,Employee involved in business decisions,Growing Business,51–200 employees,Technology,8–15 years,4.0,3,2.0,3,5.0,5.0,2.0,5.0,5.0,2.0,2.0,1.0,Moderate Adoption,0.6295,Moderate Readiness
+,Business Owner,Growing Business,2–10 employees,Technology,1–3 years,3.0,3,4.0,3,5.0,1.0,5.0,1.0,4.0,4.0,3.0,2.0,Moderate Adoption,0.5745,Moderate Readiness
+,Employee involved in business decisions,Growing Business,More than 200 employees,Retail,Less than 1 year,5.0,2,4.0,4,1.0,2.0,1.0,2.0,2.0,4.0,1.0,4.0,Moderate Adoption,0.5035,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,More than 200 employees,Service,More than 15 years,4.0,1,5.0,2,2.0,4.0,1.0,1.0,5.0,5.0,2.0,2.0,Moderate Adoption,0.5505,Moderate Readiness
+,Business Owner,Early Stage Startup,51–200 employees,Manufacturing,More than 15 years,4.0,1,4.0,2,4.0,1.0,2.0,1.0,4.0,5.0,2.0,1.0,Moderate Adoption,0.45299999999999996,Moderate Readiness
+,Employee involved in business decisions,Growing Business,51–200 employees,Retail,1–3 years,4.0,2,3.0,3,2.0,2.0,2.0,1.0,5.0,4.0,2.0,3.0,Moderate Adoption,0.5095000000000001,Moderate Readiness
+,Business Owner,Early Stage Startup,More than 200 employees,Manufacturing,1–3 years,5.0,4,5.0,5,1.0,1.0,2.0,2.0,4.0,2.0,4.0,2.0,Moderate Adoption,0.6,Moderate Readiness
+,Startup Founder,Growing Business,More than 200 employees,Retail,1–3 years,5.0,5,4.0,4,3.0,1.0,1.0,4.0,4.0,4.0,1.0,1.0,Moderate Adoption,0.6134999999999999,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,51–200 employees,Other,8–15 years,5.0,5,4.0,3,4.0,5.0,4.0,2.0,5.0,4.0,5.0,4.0,Moderate Adoption,0.8469999999999999,High Readiness
+,Business Owner,Mature Business,More than 200 employees,Retail,8–15 years,5.0,5,4.0,4,4.0,1.0,2.0,2.0,4.0,2.0,2.0,1.0,Moderate Adoption,0.6509999999999999,Moderate Readiness
+,Student,Growing Business,More than 200 employees,Retail,1–3 years,5.0,5,4.0,4,1.0,4.0,5.0,1.0,5.0,4.0,2.0,3.0,Moderate Adoption,0.7035,High Readiness
+,Employee involved in business decisions,Mature Business,51–200 employees,Technology,1–3 years,5.0,4,5.0,1,1.0,1.0,2.0,2.0,5.0,5.0,2.0,4.0,Moderate Adoption,0.594,Moderate Readiness
+,Business Owner,Growing Business,More than 200 employees,Retail,More than 15 years,5.0,5,1.0,4,4.0,1.0,4.0,5.0,2.0,4.0,2.0,3.0,Moderate Adoption,0.5385,Moderate Readiness
+,Startup Founder,Growing Business,More than 200 employees,Agriculture,4–7 years,4.0,5,4.0,4,1.0,4.0,5.0,4.0,4.0,5.0,2.0,4.0,Moderate Adoption,0.6735,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,11–50 employees,Service,8–15 years,3.0,5,4.0,2,4.0,5.0,5.0,4.0,5.0,4.0,1.0,4.0,Moderate Adoption,0.7629999999999999,High Readiness
+,Business Owner,Early Stage Startup,More than 200 employees,Service,8–15 years,4.0,1,5.0,4,5.0,4.0,2.0,4.0,4.0,4.0,2.0,1.0,Moderate Adoption,0.6509999999999999,Moderate Readiness
+,Student,Growing Business,51–200 employees,Technology,More than 15 years,5.0,5,3.0,2,1.0,1.0,4.0,1.0,4.0,2.0,2.0,4.0,Moderate Adoption,0.5429999999999999,Moderate Readiness
+,Entrepreneur,Mature Business,51–200 employees,Technology,Less than 1 year,4.0,4,4.0,4,4.0,5.0,1.0,4.0,5.0,4.0,2.0,1.0,Moderate Adoption,0.7209999999999999,High Readiness
+,Employee involved in business decisions,Growing Business,11–50 employees,Service,8–15 years,5.0,3,4.0,5,1.0,1.0,4.0,1.0,5.0,5.0,1.0,3.0,Moderate Adoption,0.5925,Moderate Readiness
+,Employee involved in business decisions,Idea Stage,51–200 employees,Service,8–15 years,4.0,2,2.0,4,1.0,5.0,1.0,1.0,1.0,5.0,5.0,4.0,Moderate Adoption,0.4435,Moderate Readiness
+,Startup Founder,Idea Stage,More than 200 employees,Retail,8–15 years,5.0,4,4.0,4,4.0,1.0,5.0,1.0,5.0,4.0,4.0,1.0,Moderate Adoption,0.6509999999999999,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,51–200 employees,Technology,8–15 years,4.0,4,4.0,5,2.0,1.0,4.0,5.0,4.0,5.0,2.0,2.0,Moderate Adoption,0.57,Moderate Readiness
+,Business Owner,Growing Business,More than 200 employees,Service,1–3 years,4.0,5,4.0,5,1.0,1.0,2.0,2.0,1.0,1.0,5.0,4.0,Moderate Adoption,0.5325,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,51–200 employees,Retail,8–15 years,5.0,4,5.0,4,4.0,2.0,5.0,2.0,5.0,5.0,4.0,2.0,Moderate Adoption,0.7435,High Readiness
+,Employee involved in business decisions,Early Stage Startup,More than 200 employees,Other,Less than 1 year,4.0,4,4.0,2,1.0,5.0,1.0,1.0,5.0,5.0,1.0,2.0,Moderate Adoption,0.5905,Moderate Readiness
+,Student,Growing Business,More than 200 employees,Manufacturing,4–7 years,4.0,4,5.0,3,2.0,1.0,5.0,1.0,2.0,3.0,2.0,4.0,Moderate Adoption,0.5594999999999999,Moderate Readiness
+,Employee involved in business decisions,Mature Business,51–200 employees,Technology,1–3 years,5.0,3,1.0,2,4.0,1.0,1.0,2.0,5.0,5.0,4.0,1.0,Moderate Adoption,0.46049999999999996,Moderate Readiness
+,Business Owner,Growing Business,More than 200 employees,Retail,1–3 years,4.0,1,4.0,2,4.0,1.0,2.0,2.0,2.0,4.0,3.0,2.0,Moderate Adoption,0.42300000000000004,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,More than 200 employees,Retail,8–15 years,5.0,1,4.0,2,5.0,1.0,1.0,2.0,5.0,5.0,2.0,2.0,Moderate Adoption,0.5805,Moderate Readiness
+,Employee involved in business decisions,Growing Business,More than 200 employees,Agriculture,4–7 years,1.0,2,1.0,4,1.0,1.0,4.0,1.0,5.0,4.0,3.0,2.0,Moderate Adoption,0.276,Low Readiness
+,Employee involved in business decisions,Early Stage Startup,More than 200 employees,Retail,More than 15 years,4.0,2,3.0,2,4.0,4.0,5.0,2.0,2.0,4.0,1.0,1.0,Moderate Adoption,0.4605,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,More than 200 employees,Retail,4–7 years,5.0,1,4.0,3,5.0,1.0,5.0,1.0,5.0,4.0,1.0,2.0,Moderate Adoption,0.6045,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,More than 200 employees,Manufacturing,More than 15 years,4.0,5,5.0,2,2.0,5.0,5.0,2.0,2.0,4.0,4.0,2.0,Moderate Adoption,0.6055,Moderate Readiness
+,Employee involved in business decisions,Growing Business,More than 200 employees,Service,More than 15 years,4.0,5,5.0,2,4.0,1.0,2.0,4.0,3.0,1.0,1.0,1.0,Moderate Adoption,0.5805,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,More than 200 employees,Retail,1–3 years,5.0,4,2.0,4,1.0,1.0,5.0,1.0,4.0,4.0,4.0,1.0,Moderate Adoption,0.4335,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,More than 200 employees,Manufacturing,8–15 years,4.0,3,5.0,2,5.0,4.0,4.0,4.0,3.0,5.0,5.0,5.0,Moderate Adoption,0.753,High Readiness
+,Business Owner,Idea Stage,More than 200 employees,Retail,More than 15 years,4.0,2,4.0,2,2.0,2.0,5.0,2.0,4.0,4.0,2.0,3.0,Moderate Adoption,0.49299999999999994,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,51–200 employees,Manufacturing,More than 15 years,5.0,4,5.0,4,1.0,4.0,1.0,1.0,4.0,4.0,4.0,3.0,Moderate Adoption,0.6809999999999998,Moderate Readiness
+,Employee involved in business decisions,Early Stage Startup,More than 200 employees,Manufacturing,4–7 years,5.0,2,4.0,2,5.0,5.0,1.0,2.0,2.0,3.0,2.0,4.0,Moderate Adoption,0.6804999999999999,Moderate Readiness
+,Entrepreneur,Mature Business,51–200 employees,Manufacturing,1–3 years,1.0,2,4.0,4,1.0,2.0,1.0,1.0,5.0,4.0,4.0,1.0,Moderate Adoption,0.3835,Low Readiness

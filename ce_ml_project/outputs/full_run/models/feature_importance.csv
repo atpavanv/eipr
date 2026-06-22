@@ -1,0 +1,103 @@
+feature,importance_mean
+sustainability_knowledge,0.0
+innovation_capability,0.0
+resource_availability,0.0
+customer_demand,0.0
+CE_readiness_score,0.0
+business_size_code,0.0
+industry_type_code,0.0
+what_is_your_occupation?_Employee,0.0
+what_is_your_occupation?_Entrepreneur,0.0
+what_is_your_occupation?_Other,0.0
+what_is_your_occupation?_Student,0.0
+what_best_describes_you?_Aware,0.0
+what_best_describes_you?_Business Owner,0.0
+what_best_describes_you?_Employee involved in business decisions,0.0
+what_best_describes_you?_Entrepreneur,0.0
+what_best_describes_you?_Highly Aware,0.0
+what_best_describes_you?_Moderately Aware,0.0
+what_best_describes_you?_Not Aware,0.0
+what_best_describes_you?_Slightly Aware,0.0
+what_best_describes_you?_Startup Founder,0.0
+what_best_describes_you?_Student,0.0
+what_stage_best_describes_your_business?_Early Stage Startup,0.0
+what_stage_best_describes_your_business?_Extremely Important,0.0
+what_stage_best_describes_your_business?_Growing Business,0.0
+what_stage_best_describes_your_business?_Idea Stage,0.0
+what_stage_best_describes_your_business?_Important,0.0
+what_stage_best_describes_your_business?_Mature Business,0.0
+what_stage_best_describes_your_business?_Moderately Important,0.0
+what_stage_best_describes_your_business?_Not Important,0.0
+what_stage_best_describes_your_business?_Slightly Important,0.0
+business_size_11–50 employees,0.0
+business_size_2–10 employees,0.0
+business_size_51–200 employees,0.0
+business_size_Always,0.0
+business_size_Individual,0.0
+business_size_More than 200 employees,0.0
+business_size_Never,0.0
+business_size_Often,0.0
+business_size_Rarely,0.0
+business_size_Sometimes,0.0
+industry_type_Agree,0.0
+industry_type_Agriculture,0.0
+industry_type_Disagree,0.0
+industry_type_Manufacturing,0.0
+industry_type_Neutral,0.0
+industry_type_Other,0.0
+industry_type_Retail,0.0
+industry_type_Service,0.0
+industry_type_Strongly Agree,0.0
+industry_type_Strongly Disagree,0.0
+industry_type_Technology,0.0
+years_of_operation_0–5%,0.0
+years_of_operation_11–20%,0.0
+years_of_operation_1–3 years,0.0
+years_of_operation_21–30%,0.0
+years_of_operation_4–7 years,0.0
+years_of_operation_6–10%,0.0
+years_of_operation_8–15 years,0.0
+years_of_operation_Above 30%,0.0
+years_of_operation_Less than 1 year,0.0
+years_of_operation_More than 15 years,0.0
+digital_maturity_1.0,0.0
+digital_maturity_2.0,0.0
+digital_maturity_3.0,0.0
+digital_maturity_4.0,0.0
+digital_maturity_5.0,0.0
+access_to_funding_1.0,0.0
+access_to_funding_2.0,0.0
+access_to_funding_3.0,0.0
+access_to_funding_4.0,0.0
+access_to_funding_5.0,0.0
+competitive_pressure_1.0,0.0
+competitive_pressure_2.0,0.0
+competitive_pressure_4.0,0.0
+competitive_pressure_5.0,0.0
+supplier_support_1.0,0.0
+supplier_support_2.0,0.0
+supplier_support_4.0,0.0
+supplier_support_5.0,0.0
+government_incentives_1.0,0.0
+government_incentives_2.0,0.0
+government_incentives_3.0,0.0
+government_incentives_4.0,0.0
+government_incentives_5.0,0.0
+environmental_regulations_1.0,0.0
+environmental_regulations_2.0,0.0
+environmental_regulations_3.0,0.0
+environmental_regulations_4.0,0.0
+environmental_regulations_5.0,0.0
+waste_practices_1.0,0.0
+waste_practices_2.0,0.0
+waste_practices_3.0,0.0
+waste_practices_4.0,0.0
+waste_practices_5.0,0.0
+ce_integration_1.0,0.0
+ce_integration_2.0,0.0
+ce_integration_3.0,0.0
+ce_integration_4.0,0.0
+ce_integration_5.0,0.0
+CE_readiness_class_High Readiness,0.0
+CE_readiness_class_Low Readiness,0.0
+CE_readiness_class_Moderate Readiness,0.02207207207207208

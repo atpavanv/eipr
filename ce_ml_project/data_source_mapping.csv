@@ -1,0 +1,9 @@
+source,portal,variable,description,url,notes
+World Bank,World Bank India,NY.GDP.PCAP.CD,GDP per capita (current US$),https://data.worldbank.org/indicator/NY.GDP.PCAP.CD,Used as economic proxy
+NITI Aayog,SDG India Index,SDG_Index,State-level SDG scores,https://www.niti.gov.in/sdg-india-index,Use as regional sustainability benchmark
+MSME India,MSME Data,msme_count_by_industry,Counts of MSMEs by industry,https://msme.gov.in,Requires download from portal
+CPCB,CPCB Open Data,waste_generation_by_sector,Waste generation estimates by sector,https://cpcb.nic.in,Proxy for waste management cost
+MoEFCC,MoEFCC Reports,environmental_regulations_index,Presence and stringency of regulations,https://moef.gov.in,Qualitative mapping may be needed
+OECD,OECD Indicators,environment_policy_index,Environmental policy stringency,https://data.oecd.org,Use as benchmark if India data not available
+UNEP,UN Environment,resource_efficiency_index,Resource efficiency and circularity indicators,https://www.unep.org,Global benchmark
+Data.gov.in,data.gov.in,portal_resources,misc datasets (search by keywords),https://data.gov.in,Search by resource and download CSV

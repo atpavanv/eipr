@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+seaborn
+shap
+scipy
+requests
+wbgapi
+pycountry
+xgboost
+lightgbm
+catboost
+imbalanced-learn
+jinja2
