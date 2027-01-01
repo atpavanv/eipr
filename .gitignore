@@ -1,6 +1,19 @@
-@"
+# Local development
 .venv/
 venv/
 __pycache__/
-*.pyc
-"@ | Out-File -Encoding utf8 .gitignore
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+
+# Local survey exports, generated models and reports
+*.csv
+*.xlsx
+*.pkl
+*.joblib
+*.parquet
+catboost_info/
+outputs/
+data/raw/
