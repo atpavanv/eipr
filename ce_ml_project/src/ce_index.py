@@ -1,21 +1,9 @@
-"""Circular Economy Readiness Index construction
+"""Score five-point survey items on a fixed scale, independent of the cohort."""
 
-This module implements a literature-backed scoring function to combine survey
-and derived indicators into a CE Readiness Score (0-1) and a 3-class label.
+import math
 
-Assumptions / rationale:
-- Use eight domains shown in CE literature as drivers of adoption: sustainability
-  knowledge, innovation capability, digital readiness, resource availability,
-  access to funding, customer demand, government support, and circular practices.
-- Each domain is normalized to [0,1] using min-max across observed values.
-- Weights reflect relative importance from entrepreneurship and CE literature
-  (innovation and funding weighted slightly higher). These are documented here
-  but can be adjusted.
-- Score thresholds: <0.4 -> Low, 0.4-0.7 -> Moderate, >=0.7 -> High.
-"""
-from typing import List
-import pandas as pd
 import numpy as np
+import pandas as pd
 
 
 DEFAULT_WEIGHTS = {
@@ -30,51 +18,37 @@ DEFAULT_WEIGHTS = {
 }
 
 
-def _normalize_series(s: pd.Series) -> pd.Series:
-    s = pd.to_numeric(s, errors='coerce')
-    if s.isna().all():
-        return s
-    mn = s.min()
-    mx = s.max()
-    if pd.isna(mn) or pd.isna(mx) or mx == mn:
-        return s.fillna(0)
-    return (s - mn) / (mx - mn)
+def compute_ce_index(df: pd.DataFrame, weights: dict | None = None) -> pd.DataFrame:
+    """Return a copy with score, observed weight fraction and readiness band.
+
+    Only answers on the 1–5 scale count toward the score. Missing items carry
+    no weight. A row without usable answers remains unclassified.
+    """
+    weights = DEFAULT_WEIGHTS if weights is None else weights
+    w = pd.Series(weights, dtype=float)
+    if not np.isfinite(w).all() or (w < 0).any():
+        raise ValueError("Weights must be finite and nonnegative")
+    total = w.sum()
+    if not math.isfinite(total) or total <= 0:
+        raise ValueError("Weights must have a positive finite sum")
+    if not df.columns.is_unique:
+        raise ValueError("Survey column names must be unique")
+
+    items = df.reindex(columns=w.index).apply(pd.to_numeric, errors="coerce")
+    items = items.where(items.isin([1, 2, 3, 4, 5]))
+    observed = items.notna().mul(w, axis="columns").sum(axis=1)
+    weighted = ((items - 1) / 4).mul(w, axis="columns").sum(axis=1)
+    score = weighted.div(observed.where(observed > 0)).clip(0, 1).round(12)
+
+    result = df.copy()
+    result["CE_readiness_score"] = score
+    result["CE_readiness_coverage"] = (observed / total).clip(0, 1)
+    result["CE_readiness_class"] = pd.cut(
+        score, [-np.inf, 0.4, 0.7, np.inf], right=False,
+        labels=["Low Readiness", "Moderate Readiness", "High Readiness"],
+    ).astype("string")
+    return result
 
 
-def compute_ce_index(df: pd.DataFrame, weights: dict = None) -> pd.DataFrame:
-    df = df.copy()
-    if weights is None:
-        weights = DEFAULT_WEIGHTS
-
-    domains = list(weights.keys())
-    normed = {}
-    for d in domains:
-        if d in df.columns:
-            normed[d] = _normalize_series(df[d]).fillna(0)
-        else:
-            # missing domain -> zero contribution
-            normed[d] = pd.Series(0, index=df.index)
-
-    # Build score
-    score = pd.Series(0.0, index=df.index)
-    total_w = sum(weights.values())
-    for d, w in weights.items():
-        score += normed[d] * (w / total_w)
-
-    df['CE_readiness_score'] = score
-
-    def map_class(v: float) -> str:
-        if pd.isna(v):
-            return 'Moderate Readiness'
-        if v < 0.4:
-            return 'Low Readiness'
-        if v < 0.7:
-            return 'Moderate Readiness'
-        return 'High Readiness'
-
-    df['CE_readiness_class'] = df['CE_readiness_score'].apply(map_class)
-    return df
-
-
-def compute_and_attach(df: pd.DataFrame, weights: dict = None) -> pd.DataFrame:
+def compute_and_attach(df: pd.DataFrame, weights: dict | None = None) -> pd.DataFrame:
     return compute_ce_index(df, weights)
