@@ -1,0 +1,41 @@
+name: Survey and baseline tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /requirements-core.txt
+            /ce_ml_project/src/*.py
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements-core.txt
+      - run: python -m unittest discover -s ce_ml_project/src -v
+      - name: Verify saved baseline metrics using fictional responses
+        run: |
+          python -m ce_ml_project.src.pipeline --demo --out outputs/demo
+          python - <<'PYTHON'
+          import csv
+          from pathlib import Path
+
+          summary = Path("outputs/demo/models/model_results_summary.csv")
+          with summary.open(encoding="utf-8") as handle:
+              rows = list(csv.DictReader(handle))
+          assert {row["model"] for row in rows} == {"rf", "dt", "logreg"}
+          assert all(int(row["rows"]) == 90 for row in rows)
+          assert all(0 <= float(row["oof_macro_f1"]) <= 1 for row in rows)
+          PYTHON
